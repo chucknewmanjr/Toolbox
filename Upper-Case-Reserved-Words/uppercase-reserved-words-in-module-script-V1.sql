@@ -36,13 +36,22 @@ declare @Words table (
 
 -- Insert SQL Server reserved keywords.
 insert @Words (WordValue) values
-	-- , ('VALUE') 
-	--, ('ARE')
+	/*
+		, ('VALUE') 
+		, ('ARE')
+		, ('OBJECT_ID')
+	*/
 	-- Excluded since these are usually lower case.
 
 	('NOCOUNT')
 	, ('XACT_ABORT')
 	, ('returns')
+	, ('BEGIN try')
+	, ('END try')
+	, ('BEGIN catch')
+	, ('END catch')
+	, ('xact_abort')
+	, ('CROSS apply')
 
 	, ('$PARTITION')
 	, ('@@CONNECTIONS')
@@ -425,7 +434,6 @@ insert @Words (WordValue) values
 	, ('NULLIF')
 	, ('NUMERIC')
 	, ('OBJECT_DEFINITION')
-	, ('OBJECT_ID')
 	, ('OBJECT_ID_FROM_EDGE_ID')
 	, ('OBJECT_ID_FROM_NODE_ID')
 	, ('OBJECT_NAME')
