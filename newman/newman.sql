@@ -35,6 +35,6 @@ go
 select * from #t2
 */
 
-with t as(select x,0i,CAST(''as varchar(MAX)) a from (values(1029455660506050),(2270171348526990934),(4407174318369854082),(1441237924708470))t(x)union all select x,i+1,a+SUBSTRING(' /\', x/POWER(3.0,i)%3+1,1)from t where i<40)select'--'+a from t where i=40
+with t as(select x,0i,CAST(''as varchar(MAX))a from(values(1029455660506050),(2270171348526990934),(4407174318369854082),(1441237924708470))t(x)union all select x,i+1,a+SUBSTRING(' /\',x/POWER(3.,i)%3+1,1)from t where i<40)select'--'+a from t where i=40
 go
 
